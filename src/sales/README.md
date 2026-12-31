@@ -1,0 +1,1 @@
+El módulo `sales` se implementará en el Step 2 del plan. Su integración descontará las cantidades de los lotes seleccionados dentro de una transacción.
